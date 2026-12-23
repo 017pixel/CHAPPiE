@@ -1,3 +1,16 @@
+> [!WARNING]
+> **Dieses Projekt ist veraltet, deprecated und ein Legacy-Projekt.** CHAPPiE war ein Experimentierprojekt für den Bundeswettbewerb für künstliche Intelligenz, in das ich ziemlich reingekackt habe. Es war am Ende ein großer Reinfall. Es ist nicht mehr up to date, die Ergebnisse und Entwicklungen sind schlecht, und der Code ist ein unorganisierter, vibe-coded Legacy-Haufen, den ich selbst heute nicht mehr richtig erklären könnte. Bitte sieh dieses Repository nicht als meine Messlatte oder als repräsentatives Projekt von mir an.
+
+Hier habe ich sehr viel gelernt, vor allem daraus, was nicht funktioniert hat. Ich habe mich zu sehr auf das Ergebnis konzentriert und zu wenig darauf, wie es zu dem Ergebnis kommt und was im Hintergrund passiert. Ich habe zu wenig recherchiert, schlechte Forschungsbedingungen gehabt, falsche Vergleiche gemacht (kleine lokale Modelle gegen viel größere Cloud-Modelle) und versucht, alles auf einmal zu machen: eine simulierte Lebensform, einen kompletten KI-Chatbot und Activation Steering in einem Projekt. In diesem kleinen Rahmen funktioniert so eine komplette Lebenssimulation mit KI nicht. Ich habe viel mit KI-Agents gearbeitet und einzelne Test-Sets selbst geschrieben, aber ich habe nicht genug verstanden, was der Code eigentlich macht. Es war unstrukturiert und unprofessionell. Das war kein gutes Projekt.
+
+Das Repository bleibt online, als alte Referenz und Lernerinnerung: Ich habe hier Scheiße gebaut, ich habe daraus gelernt, und ich kann es besser. Bitte seht dieses alte Projekt nicht als das, was ich heute mache.
+
+## Mein aktuelles Projekt
+
+Mein richtiges, neues Projekt ist **[CHAPPiE Activation Steering](https://github.com/017pixel/chappie-activation-steering)**. Dort konzentriere ich mich auf eine Sache: Activation Steering. Das war der Teil, der mich hier am meisten interessiert hat. Ich mache das jetzt professionell, wissenschaftlich korrekt, mit einem richtigen Paper, richtigen Auswertungen und richtigen Experimenten. Damit gehe ich bei **Jugend forscht 2027** im Bereich Mathematik/Informatik an den Start. Mir geht es jetzt um den Weg zum Ziel und darum, zu verstehen, wie es zu einem Ergebnis kommt, nicht nur um das Ergebnis selbst. Schaut euch das neue Projekt an, das ist das, was ich heute mache.
+
+---
+
 # CHAPPiE
 
 CHAPPiE ist ein Forschungssystem für die lokale Antwortgenerierung mit Sprachmodellen. Untersucht wird, wie ein gespeicherter Emotionszustand, episodisches Gedächtnis und eine Life-Simulation das beobachtbare Verhalten über mehrere Interaktionen verändern.
